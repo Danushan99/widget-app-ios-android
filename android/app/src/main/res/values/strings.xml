@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iWidgets</string>
+    <string name="widget_description">Display counter value from the app</string>
+    <string name="clock_widget_description">Beautiful digital clock with date and time</string>
+    <string name="screenshot_widget_description">Display your latest screenshot or favorite image</string>
+</resources>
